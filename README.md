@@ -1,11 +1,23 @@
-<div align="center">
+# Portofolio & Biodata Dina Ma'rifah (10 DKV)
 
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
+Website biodata dan portofolio karya kelas 10 DKV SMK 4 PPU milik **Dina Ma'rifah** yang dibangun dengan React, Vite, dan Tailwind CSS.
 
-  <h1>Built with AI Studio</h2>
+## Deploy melalui GitHub Pages
 
-  <p>The fastest path from prompt to production with Gemini.</p>
+1. Push proyek ini ke repository GitHub Anda (`main` atau `master`).
+2. Di repository GitHub Anda, buka **Settings → Pages → Build and deployment → Source** lalu pilih **GitHub Actions**.
+3. Pastikan file `.github/workflows/deploy.yml` ada di repository GitHub Anda untuk menjalankan `npm install --legacy-peer-deps` dan `npm run build` lalu mempublikasikan folder `dist`.
 
-  <a href="https://aistudio.google.com/apps">Start building</a>
+## Menjalankan & Build Secara Lokal
 
-</div>
+```bash
+npm install
+npm run dev
+```
+
+Untuk membuat hasil build produksi (`dist/`):
+
+```bash
+npm run build
+npm run preview
+```
